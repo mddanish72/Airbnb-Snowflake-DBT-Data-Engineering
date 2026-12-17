@@ -8,3 +8,20 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+
+# dbt generated files
+logs/
+target/
+dbt_packages/
+
+# Local backups
+*.backup
+
+# Credentials
+.env
+
+
+# dbt credentials
+profiles.yml
